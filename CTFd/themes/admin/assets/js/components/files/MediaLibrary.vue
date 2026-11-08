@@ -169,13 +169,13 @@
                     multiple
                   />
                   <sub class="help-block">
-                    Attach multiple files using Control+Click or Cmd+Click.
+                    使用Control+Click或Cmd+Click上传多个文件。
                   </sub>
                 </div>
               </div>
               <div class="col">
                 <div class="form-group">
-                  <label>Upload File Location</label>
+                  <label>更新文件位置</label>
                   <input
                     class="form-control"
                     type="text"
@@ -200,7 +200,7 @@
               type="submit"
               class="btn btn-primary media-upload-button"
             >
-              Upload
+              上传
             </button>
           </div>
         </div>

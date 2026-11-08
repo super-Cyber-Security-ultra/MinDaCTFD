@@ -3,10 +3,10 @@
     <form @submit.prevent="updateNext">
       <div class="form-group">
         <label>
-          Next Challenge
+          下个题目
           <br />
           <small class="text-muted"
-            >Challenge to recommend after solving this challenge</small
+            >解决此题目后推荐的题目</small
           >
         </label>
         <select class="form-control custom-select" v-model="selected_id">
@@ -25,7 +25,7 @@
           class="btn btn-success float-right"
           :disabled="!updateAvailable"
         >
-          Save
+          保存
         </button>
       </div>
     </form>

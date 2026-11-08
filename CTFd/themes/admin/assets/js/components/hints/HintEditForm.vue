@@ -6,7 +6,7 @@
           <div class="container">
             <div class="row">
               <div class="col-md-12">
-                <h3>Hint</h3>
+                <h3>提示</h3>
               </div>
             </div>
           </div>
@@ -43,7 +43,7 @@
                   <div class="form-group">
                     <label>
                       Cost<br />
-                      <small>How many points it costs to see your hint.</small>
+                      <small>查看提示需要多少分。</small>
                     </label>
                     <input
                       type="number"
@@ -57,8 +57,7 @@
                     <label>
                       Requirements<br />
                       <small
-                        >Hints that must be unlocked before unlocking this
-                        hint</small
+                        >提示在解锁以下提示前无法解锁</small
                       >
                     </label>
                     <div
@@ -85,7 +84,7 @@
             <div class="container">
               <div class="row">
                 <div class="col-md-12">
-                  <button class="btn btn-primary float-right">Submit</button>
+                  <button class="btn btn-primary float-right">提交</button>
                 </div>
               </div>
             </div>

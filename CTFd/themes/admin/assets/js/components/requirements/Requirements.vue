@@ -55,7 +55,7 @@
           class="btn btn-success float-right"
           :disabled="!newRequirements"
         >
-          Save
+          保存
         </button>
       </div>
     </form>

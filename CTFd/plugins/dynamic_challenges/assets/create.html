@@ -2,59 +2,58 @@
 
 {% block header %}
 <div class="alert alert-secondary" role="alert">
-	Dynamic value challenges decrease in value as they receive solves. The more solves a dynamic challenge has,
-	the lower its value is to everyone who has solved it.
+	动态分数会在题目被解出的时候降分 解出的人数越多，分数递减的越多
 </div>
 {% endblock %}
 
 
 {% block value %}
 <div class="form-group">
-	<label for="value">Initial Value<br>
+	<label for="value">初始分<br>
 		<small class="form-text text-muted">
-			This is how many points the challenge is worth initially.
+			这是题目最开始时的分数
 		</small>
 	</label>
-	<input type="number" class="form-control" name="initial" placeholder="Enter value" required>
+	<input type="number" class="form-control" name="initial" placeholder="分数" required>
 </div>
 
 <div class="form-group">
-	<label for="value">Decay Function<br>
+	<label for="value">递减函数<br>
 		<small class="form-text text-muted">
-			<span>How the dynamic value will be calculated based on the Decay value</span>
+			<span>根据衰减值计算动态值</span>
 			<ul>
-				<li>Linear: Calculated as <code>Initial - (Decay * SolveCount)</code></li>
-				<li>Logarithmic: Calculated as <code>(((Minimum - Initial) / (Decay^2)) * (SolveCount^2)) + Initial</code></li>
+				<li>线性: 计算公式 <code>初始分 - (递减数字 * 解题人数)</code></li>
+				<li>对数: 计算公式 <code>(((最低分 - 初始分) / (递减数字^2)) * (解题人数^2)) + 初始分</code></li>
 			</ul>
 		</small>
 	</label>
 	<select name="function" class="custom-select">
-		<option value="linear">Linear</option>
-		<option value="logarithmic">Logarithmic</option>
+		<option value="linear">线性</option>
+		<option value="logarithmic">对数</option>
 	</select>
 </div>
 
 <div class="form-group">
-	<label for="value">Decay<br>
+	<label for="value">递减数字<br>
 		<small class="form-text text-muted">
-			<span>The decay value is used differently depending on the above Decay Function</span>
+			<span>递减数字用于根据上述递减函数计算动态值</span>
 			<ul>
-				<li>Linear: The amount of points deducted per solve. Equal deduction per solve.</li>
-				<li>Logarithmic: The amount of solves before the challenge reaches its minimum value. Earlier solves will lose less
-					points. Later solves will lose more points</li>
+				<li>线性: 每次解决扣除的分数。每次求解的扣除额相等。</li>
+				<li>对数: 在挑战达到其最小值之前解决的数量。早期的解决方案将损失更少
+							的分数，越到后面分数越少。</li>
 			</ul>
 		</small>
 	</label>
-	<input type="number" class="form-control" name="decay" min="1" placeholder="Enter Decay value" required>
+	<input type="number" class="form-control" name="decay" min="1" placeholder="递减限制" required>
 </div>
 
 <div class="form-group">
-	<label for="value">Minimum Value<br>
+	<label for="value">最低分<br>
 		<small class="form-text text-muted">
-			This is the lowest that the challenge can be worth
+			这是题目的最低分
 		</small>
 	</label>
-	<input type="number" class="form-control" name="minimum" placeholder="Enter minimum value" required>
+	<input type="number" class="form-control" name="minimum" placeholder="最低分" required>
 </div>
 {% endblock %}
 

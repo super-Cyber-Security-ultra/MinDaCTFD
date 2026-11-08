@@ -28,7 +28,7 @@ class MultiChoiceChallenge(Challenges):
 
 class MultiChoiceValueChallenge(BaseChallenge):
     id = "multichoice"  # Unique identifier used to register challenges
-    name = "multichoice"  # Name of a challenge type
+    name = "多选题"  # Name of a challenge type
     templates = {  # Handlebars templates used for each aspect of challenge editing & viewing
         "create": "/plugins/ctfd-plugin-multichoice/assets/create.html",
         "update": "/plugins/ctfd-plugin-multichoice/assets/update.html",
@@ -43,7 +43,7 @@ class MultiChoiceValueChallenge(BaseChallenge):
     route = "/plugins/ctfd-plugin-multichoice/assets/"
     # Blueprint used to access the static_folder directory.
     blueprint = Blueprint(
-        "multichoice",
+        "多选题",
         __name__,
         template_folder="templates",
         static_folder="assets",

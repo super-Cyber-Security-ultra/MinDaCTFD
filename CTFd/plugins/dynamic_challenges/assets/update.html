@@ -11,21 +11,21 @@
 </div>
 
 <div class="form-group">
-	<label for="value">Initial Value<br>
+	<label for="value">初始分<br>
 		<small class="form-text text-muted">
-			This is how many points the challenge was worth initially.
+			这是题目最开始的分数
 		</small>
 	</label>
 	<input type="number" class="form-control chal-initial" name="initial" value="{{ challenge.initial }}" required>
 </div>
 
 <div class="form-group">
-	<label for="value">Decay Function<br>
+	<label for="value">递减函数<br>
 		<small class="form-text text-muted">
-			<span>How the dynamic value will be calculated based on the Decay value</span>
+			<span>根据衰减值计算动态值</span>
 			<ul>
-				<li>Linear: Calculated as <code>Initial - (Decay * SolveCount)</code></li>
-				<li>Logarithmic: Calculated as <code>(((Minimum - Initial) / (Decay^2)) * (SolveCount^2)) + Initial</code></li>
+				<li>线性: 计算公式: <code>初始分 - (递减数字 * 解题人数)</code></li>
+				<li>对数: 计算公式: <code>(((最低分 - 初始分) / (递减数字^2)) * (解题人数^2)) + 初始分</code></li>
 			</ul>
 		</small>
 	</label>
@@ -36,12 +36,13 @@
 </div>
 
 <div class="form-group">
-	<label for="value">Decay<br>
+	<label for="value">递减数字<br>
 		<small class="form-text text-muted">
-			<span>The decay value is used differently depending on the above Decay Function</span>
+			<span>递减数字用于根据上述递减函数计算动态值</span>
 			<ul>
-				<li>Linear: The amount of points deducted per solve. Equal deduction per solve.</li>
-				<li>Logarithmic: The amount of solves before the challenge reaches its minimum value. Earlier solves will lose less points. Later solves will lose more points</li>
+				<li>线性: 每次解决扣除的分数。每次求解的扣除额相等。</li>
+				<li>对数: 在挑战达到其最小值之前解决的数量。早期的解决方案将损失更少
+							的分数，越到后面分数越少。</li>
 			</ul>
 		</small>
 	</label>
@@ -49,9 +50,9 @@
 </div>
 
 <div class="form-group">
-	<label for="value">Minimum Value<br>
+	<label for="value">最低分<br>
 		<small class="form-text text-muted">
-			This is the lowest that the challenge can be worth
+			这是题目的最低分
 		</small>
 	</label>
 	<input type="number" class="form-control chal-minimum" name="minimum" value="{{ challenge.minimum }}" required>

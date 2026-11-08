@@ -64,7 +64,7 @@ function bulkEditUsers(_event) {
       </div>
     </form>
     `),
-    button: "Submit",
+    button: "提交",
     success: function () {
       let data = $("#users-bulk-edit").serializeJSON(true);
       const reqs = [];

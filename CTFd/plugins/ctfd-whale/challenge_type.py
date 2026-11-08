@@ -14,7 +14,7 @@ from .utils.control import ControlUtil
 
 class DynamicValueDockerChallenge(BaseChallenge):
     id = "dynamic_docker"  # Unique identifier used to register challenges
-    name = "dynamic_docker"  # Name of a challenge type
+    name = "动态docker靶机"  # Name of a challenge type
     # Blueprint used to access the static_folder directory.
     blueprint = Blueprint(
         "ctfd-whale-challenge",

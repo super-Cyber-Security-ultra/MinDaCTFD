@@ -91,7 +91,7 @@
             type="button"
             @click="saveField()"
           >
-            Save
+            保存
           </button>
         </div>
       </div>

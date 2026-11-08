@@ -119,7 +119,7 @@ class SocialSettingsForm(BaseForm):
 
 class LegalSettingsForm(BaseForm):
     tos_url = URLField(
-        "条例连接",
+        "条例链接",
         description="通往条例文件的外部链接",
     )
     tos_text = TextAreaField(

@@ -229,20 +229,20 @@ function solveSelectedMissingChallenges(event) {
     } ${target} correct for ${htmlEntities(window.TEAM_NAME)}?`,
     success: function () {
       ezAlert({
-        title: `User Attribution`,
+        title: `用户属性`,
         body: `
         Which user on ${htmlEntities(window.TEAM_NAME)} solved these challenges?
         <div class="pb-3" id="query-team-member-solve">
         ${$("#team-member-select").html()}
         </div>
         `,
-        button: "Mark Correct",
+        button: "标记正确",
         success: function () {
           const USER_ID = $("#query-team-member-solve > select").val();
           const reqs = [];
           for (var challengeID of challengeIDs) {
             let params = {
-              provided: "MARKED AS SOLVED BY ADMIN",
+              provided: "被管理员标记为已解决",
               user_id: USER_ID,
               team_id: window.TEAM_ID,
               challenge_id: challengeID,

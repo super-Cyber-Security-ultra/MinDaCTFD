@@ -13,7 +13,7 @@
 
     <div class="form-group">
       <label
-        >Tag
+        >标签
         <br />
         <small class="text-muted">输入标签并按下enter</small>
       </label>

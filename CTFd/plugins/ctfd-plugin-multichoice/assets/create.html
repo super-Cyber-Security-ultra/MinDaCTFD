@@ -6,7 +6,7 @@
 {% endblock %}
 {% block value %}
     <div class="form-group">
-	    <label for="value">Options<br>
+	    <label for="value">选项<br>
 		    <small class="form-text text-muted">
 			    这是选项，用"#"分割。
 		    </small>
@@ -15,16 +15,16 @@
 
     </div>
     <div class="form-group">
-	<label for="value">Value<br>
+	<label for="value">分数<br>
 		<small class="form-text text-muted">
 			本题分数。
 		</small>
 	</label>
-	<input type="number" class="form-control" name="value" placeholder="Enter value" required>
+	<input type="number" class="form-control" name="value" placeholder="分数" required>
 
 </div>
 {% endblock %}
 {% block type %}
 
-<input type="hidden" value="multichoice" name="type" id="chaltype">
+<input type="hidden" value="多选题" name="type" id="chaltype">
 {% endblock %}

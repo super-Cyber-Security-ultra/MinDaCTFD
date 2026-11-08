@@ -56,7 +56,7 @@ function bulkEditTeams(_event) {
       </div>
     </form>
     `),
-    button: "Submit",
+    button: "提交",
     success: function () {
       let data = $("#teams-bulk-edit").serializeJSON(true);
       const reqs = [];

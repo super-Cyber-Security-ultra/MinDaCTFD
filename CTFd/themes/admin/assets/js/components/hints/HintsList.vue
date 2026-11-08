@@ -52,7 +52,7 @@
     </table>
     <div class="col-md-12">
       <button class="btn btn-success float-right" @click="addHint">
-        Create Hint
+        新建提示
       </button>
     </div>
   </div>

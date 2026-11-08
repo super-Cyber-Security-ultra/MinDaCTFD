@@ -47,7 +47,7 @@
             id="_submit"
             name="_submit"
             type="submit"
-            value="Upload"
+            value="上传"
           />
         </div>
       </form>
@@ -98,8 +98,8 @@ export default {
     },
     deleteFile: function (fileId) {
       ezQuery({
-        title: "Delete Files",
-        body: "Are you sure you want to delete this file?",
+        title: "删除文件",
+        body: "你确定要删除这个文件吗？",
         success: () => {
           CTFd.fetch(`/api/v1/files/${fileId}`, {
             method: "DELETE",

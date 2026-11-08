@@ -3,8 +3,8 @@
     "file": "assets/CommentBox-BnAVoh6R.css",
     "src": "_CommentBox-!~{00n}~.js"
   },
-  "_CommentBox-CWxHIZaN.js": {
-    "file": "assets/CommentBox-CWxHIZaN.js",
+  "_CommentBox-BdIVKDNr.js": {
+    "file": "assets/CommentBox-BdIVKDNr.js",
     "imports": [
       "assets/js/pages/main.js"
     ],
@@ -15,27 +15,27 @@
   "_echarts-l0sNRNKZ.js": {
     "file": "assets/echarts-l0sNRNKZ.js"
   },
-  "_echarts.common-BkpF2UHI.js": {
-    "file": "assets/echarts.common-BkpF2UHI.js",
+  "_echarts.common-CjLoPh5b.js": {
+    "file": "assets/echarts.common-CjLoPh5b.js",
     "imports": [
       "assets/js/pages/main.js"
     ]
   },
-  "_graphs-lLyV0xrq.js": {
-    "file": "assets/graphs-lLyV0xrq.js",
+  "_graphs-Bx3tkSzf.js": {
+    "file": "assets/graphs-Bx3tkSzf.js",
     "imports": [
       "assets/js/pages/main.js",
-      "_echarts.common-BkpF2UHI.js"
+      "_echarts.common-CjLoPh5b.js"
     ]
   },
-  "_htmlmixed-CgqC0nGv.js": {
-    "file": "assets/htmlmixed-CgqC0nGv.js",
+  "_htmlmixed-BH5Si2eM.js": {
+    "file": "assets/htmlmixed-BH5Si2eM.js",
     "imports": [
       "assets/js/pages/main.js"
     ]
   },
-  "_tab-Cf0xqoEM.js": {
-    "file": "assets/tab-Cf0xqoEM.js",
+  "_tab-Cgs07GlA.js": {
+    "file": "assets/tab-Cgs07GlA.js",
     "imports": [
       "assets/js/pages/main.js"
     ]
@@ -66,20 +66,20 @@
     "isEntry": true
   },
   "assets/js/pages/challenge.js": {
-    "file": "assets/pages/challenge-BRM7MYMu.js",
+    "file": "assets/pages/challenge-RVj3-XfT.js",
     "src": "assets/js/pages/challenge.js",
     "isEntry": true,
     "imports": [
       "assets/js/pages/main.js",
-      "_tab-Cf0xqoEM.js",
-      "_CommentBox-CWxHIZaN.js"
+      "_tab-Cgs07GlA.js",
+      "_CommentBox-BdIVKDNr.js"
     ],
     "css": [
-      "assets/challenge-CCBTyrLt.css"
+      "assets/challenge-BymJhPOY.css"
     ]
   },
   "assets/js/pages/challenges.js": {
-    "file": "assets/pages/challenges-DRpCVON-.js",
+    "file": "assets/pages/challenges-4qO15XF4.js",
     "src": "assets/js/pages/challenges.js",
     "isEntry": true,
     "imports": [
@@ -87,32 +87,32 @@
     ]
   },
   "assets/js/pages/configs.js": {
-    "file": "assets/pages/configs-BjvGakcw.js",
+    "file": "assets/pages/configs-BKxpyXW-.js",
     "src": "assets/js/pages/configs.js",
     "isEntry": true,
     "imports": [
       "assets/js/pages/main.js",
-      "_tab-Cf0xqoEM.js",
-      "_htmlmixed-CgqC0nGv.js"
+      "_tab-Cgs07GlA.js",
+      "_htmlmixed-BH5Si2eM.js"
     ]
   },
   "assets/js/pages/editor.js": {
-    "file": "assets/pages/editor-98TtUGzD.js",
+    "file": "assets/pages/editor-Dfm7AkWU.js",
     "src": "assets/js/pages/editor.js",
     "isEntry": true,
     "imports": [
       "assets/js/pages/main.js",
-      "_htmlmixed-CgqC0nGv.js",
-      "_CommentBox-CWxHIZaN.js"
+      "_htmlmixed-BH5Si2eM.js",
+      "_CommentBox-BdIVKDNr.js"
     ]
   },
   "assets/js/pages/main.js": {
-    "file": "assets/pages/main-sbGV3kXM.js",
+    "file": "assets/pages/main-sfYu5m5B.js",
     "src": "assets/js/pages/main.js",
     "isEntry": true
   },
   "assets/js/pages/notifications.js": {
-    "file": "assets/pages/notifications-CK4oagQk.js",
+    "file": "assets/pages/notifications-CUn8nSdx.js",
     "src": "assets/js/pages/notifications.js",
     "isEntry": true,
     "imports": [
@@ -120,7 +120,7 @@
     ]
   },
   "assets/js/pages/pages.js": {
-    "file": "assets/pages/pages-DOJ3NGaE.js",
+    "file": "assets/pages/pages-Dx1QIKzl.js",
     "src": "assets/js/pages/pages.js",
     "isEntry": true,
     "imports": [
@@ -128,7 +128,7 @@
     ]
   },
   "assets/js/pages/reset.js": {
-    "file": "assets/pages/reset-U5qFYC1x.js",
+    "file": "assets/pages/reset-DsfiUZz8.js",
     "src": "assets/js/pages/reset.js",
     "isEntry": true,
     "imports": [
@@ -136,7 +136,7 @@
     ]
   },
   "assets/js/pages/scoreboard.js": {
-    "file": "assets/pages/scoreboard-ByrJOCXk.js",
+    "file": "assets/pages/scoreboard-DNjKs3SP.js",
     "src": "assets/js/pages/scoreboard.js",
     "isEntry": true,
     "imports": [
@@ -144,16 +144,16 @@
     ]
   },
   "assets/js/pages/statistics.js": {
-    "file": "assets/pages/statistics-DGLGkb45.js",
+    "file": "assets/pages/statistics-uF2V55mo.js",
     "src": "assets/js/pages/statistics.js",
     "isEntry": true,
     "imports": [
       "assets/js/pages/main.js",
-      "_echarts.common-BkpF2UHI.js"
+      "_echarts.common-CjLoPh5b.js"
     ]
   },
   "assets/js/pages/submissions.js": {
-    "file": "assets/pages/submissions-kdi-Xt3_.js",
+    "file": "assets/pages/submissions-C7TLHB3w.js",
     "src": "assets/js/pages/submissions.js",
     "isEntry": true,
     "imports": [
@@ -161,18 +161,18 @@
     ]
   },
   "assets/js/pages/team.js": {
-    "file": "assets/pages/team-Ep0lkQNM.js",
+    "file": "assets/pages/team-DqFPzsoU.js",
     "src": "assets/js/pages/team.js",
     "isEntry": true,
     "imports": [
       "assets/js/pages/main.js",
-      "_graphs-lLyV0xrq.js",
-      "_CommentBox-CWxHIZaN.js",
-      "_echarts.common-BkpF2UHI.js"
+      "_graphs-Bx3tkSzf.js",
+      "_CommentBox-BdIVKDNr.js",
+      "_echarts.common-CjLoPh5b.js"
     ]
   },
   "assets/js/pages/teams.js": {
-    "file": "assets/pages/teams-Cm2ccxJe.js",
+    "file": "assets/pages/teams-CAwsZZaJ.js",
     "src": "assets/js/pages/teams.js",
     "isEntry": true,
     "imports": [
@@ -180,18 +180,18 @@
     ]
   },
   "assets/js/pages/user.js": {
-    "file": "assets/pages/user-C2c0UJLI.js",
+    "file": "assets/pages/user-CmwkxY7E.js",
     "src": "assets/js/pages/user.js",
     "isEntry": true,
     "imports": [
       "assets/js/pages/main.js",
-      "_graphs-lLyV0xrq.js",
-      "_CommentBox-CWxHIZaN.js",
-      "_echarts.common-BkpF2UHI.js"
+      "_graphs-Bx3tkSzf.js",
+      "_CommentBox-BdIVKDNr.js",
+      "_echarts.common-CjLoPh5b.js"
     ]
   },
   "assets/js/pages/users.js": {
-    "file": "assets/pages/users-BjyOb4K2.js",
+    "file": "assets/pages/users-BYgD6OeI.js",
     "src": "assets/js/pages/users.js",
     "isEntry": true,
     "imports": [
