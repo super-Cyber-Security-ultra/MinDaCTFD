@@ -5,8 +5,9 @@ from CTFd.utils import get_config
 from .db import DBContainer, db
 from .docker import DockerUtils
 from .routers import Router
-
-
+from CTFd.time import utcnow
+import os
+from zoneinfo import ZoneInfo
 class ControlUtil:
     @staticmethod
     def try_add_container(user_id, challenge_id):
@@ -49,8 +50,8 @@ class ControlUtil:
         timeout = int(get_config("whale:docker_timeout", "3600"))
         container.start_time = container.start_time + \
                                datetime.timedelta(seconds=timeout)
-        if container.start_time > datetime.datetime.now():
-            container.start_time = datetime.datetime.now()
+        if container.start_time > utcnow():
+            container.start_time = utcnow()
             # race condition? useless maybe?
             # useful when docker_timeout < poll timeout (10 seconds)
             # doesn't make any sense

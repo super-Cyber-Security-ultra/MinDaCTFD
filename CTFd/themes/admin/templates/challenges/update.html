@@ -5,8 +5,8 @@
 	{% block name %}
 	<div class="form-group">
 		<label>
-			Name<br>
-			<small class="form-text text-muted">Challenge Name</small>
+			题目名称<br>
+			<small class="form-text text-muted">题目名称</small>
 		</label>
 		<input type="text" class="form-control chal-name" name="name" value="{{ challenge.name }}">
 	</div>
@@ -15,8 +15,8 @@
 	{% block category %}
 	<div class="form-group">
 		<label>
-			Category<br>
-			<small class="form-text text-muted">Challenge Category</small>
+			类别<br>
+			<small class="form-text text-muted">题目类别</small>
 		</label>
 		<input type="text" class="form-control chal-category" name="category" value="{{ challenge.category }}">
 	</div>
@@ -25,9 +25,9 @@
 	{% block message %}
 	<div class="form-group">
 		<label>
-			Message<br>
+			描述<br>
 			<small class="form-text text-muted">
-				Use this to give a brief introduction to your challenge.
+				使用这个来简单介绍一下你的题目
 			</small>
 		</label>
 		<textarea id="desc-editor" class="form-control chal-desc-editor markdown" name="description" rows="10">{{ challenge.description }}</textarea>
@@ -37,9 +37,9 @@
 	{% block attribution %}
 	<div class="form-group">
 		<label>
-			Attribution:<br>
+			属性:<br>
 			<small class="form-text text-muted">
-				Attribution for your challenge <small>(supports markdown)</small>
+				题目属性<small>(支持markdown)</small>
 			</small>
 		</label>
 		<input type="text" class="form-control" name="attribution" value="{{ challenge.attribution }}">
@@ -49,9 +49,9 @@
 	{% block connection_info %}
 	<div class="form-group">
 		<label>
-			Connection Info<br>
+			连接信息<br>
 			<small class="form-text text-muted">
-				Use this to specify a link, hostname, or connection instructions for your challenge.
+				用这个来指定一个链接、主机名、或者连接你靶机的说明
 			</small>
 		</label>
 		<input type="text" class="form-control chal-connection-info" name="connection_info" value="{{ challenge.connection_info | default('', true) }}">
@@ -61,9 +61,9 @@
 	{% block value %}
 	<div class="form-group">
 		<label for="value">
-			Value<br>
+			分数<br>
 			<small class="form-text text-muted">
-				This is how many points teams will receive once they solve this challenge.
+				这是他们解决题目后获得的分数
 			</small>
 		</label>
 		<input type="number" class="form-control chal-value" name="value" value="{{ challenge.value }}" required>
@@ -73,8 +73,8 @@
 	{% block max_attempts %}
 	<div class="form-group">
 		<label>
-			Max Attempts<br>
-			<small class="form-text text-muted">Maximum amount of attempts users receive. Leave at 0 for unlimited.</small>
+			最大尝试<br>
+			<small class="form-text text-muted">题目可以尝试flag的最大次数，设置为0为无限次</small>
 		</label>
 
 		<input type="number" class="form-control chal-attempts" name="max_attempts" value="{{ challenge.max_attempts }}">
@@ -84,13 +84,13 @@
 	{% block state %}
 	<div class="form-group">
 		<label>
-			State<br>
-			<small class="form-text text-muted">Changes the state of the challenge (e.g. visible, hidden)</small>
+			状态<br>
+			<small class="form-text text-muted">改变题目的状态 (比如是否显示)</small>
 		</label>
 
 		<select class="form-control custom-select" name="state">
-			<option value="visible" {% if challenge.state == "visible" %}selected{% endif %}>Visible</option>
-			<option value="hidden" {% if challenge.state == "hidden" %}selected{% endif %}>Hidden</option>
+			<option value="visible" {% if challenge.state == "visible" %}selected{% endif %}>可见</option>
+			<option value="hidden" {% if challenge.state == "hidden" %}selected{% endif %}>隐藏</option>
 		</select>
 	</div>
 	{% endblock %}
@@ -98,7 +98,7 @@
 	{% block submit %}
 	<div>
 		<button class="btn btn-success btn-outlined float-right" type="submit">
-			Update
+			更新
 		</button>
 	</div>
 	{% endblock %}

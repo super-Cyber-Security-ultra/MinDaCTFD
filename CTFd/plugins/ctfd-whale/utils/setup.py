@@ -17,9 +17,9 @@ def setup_default_configs():
         'docker_timeout': '3600',
         'frp_api_url': 'http://frpc:7400',
         'frp_http_port': '8080',
-        'frp_http_domain_suffix': '127.0.0.1.nip.io',
-        'frp_direct_port_maximum': '10100',
-        'frp_direct_port_minimum': '10000',
+        'frp_http_domain_suffix': 'None',
+        'frp_direct_port_maximum': '28200',
+        'frp_direct_port_minimum': '28000',
         'template_http_subdomain': '{container.uuid}',
         'template_chall_flag': 'flag{{{uuid}}}',
     }.items():

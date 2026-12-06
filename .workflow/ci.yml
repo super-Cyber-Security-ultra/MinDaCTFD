@@ -1,0 +1,16 @@
+version: '1.0'
+Name: CI
+displayName: CI镜像构建
+triggers:
+  push:
+    branches:
+      include:
+        - '.*'
+  pr:
+    branches:
+      include:
+        - '.*'
+stages:
+  - name: Build
+    displayName: CI2镜像构建
+    steps:

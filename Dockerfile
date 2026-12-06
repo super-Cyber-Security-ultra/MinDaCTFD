@@ -2,10 +2,11 @@ FROM python:3.11-slim-bookworm AS build
 
 WORKDIR /opt/CTFd
 
-RUN echo "deb http://mirrors.aliyun.com/debian bookworm main" > /etc/apt/sources.list.d/aliyun.list && \
-    echo "deb http://mirrors.aliyun.com/debian-security bookworm-security main" >> /etc/apt/sources.list.d/aliyun.list
+#debian 12
+# RUN echo "deb http://mirrors.aliyun.com/debian bookworm main" > /etc/apt/sources.list.d/aliyun.list && \
+#     echo "deb http://mirrors.aliyun.com/debian-security bookworm-security main" >> /etc/apt/sources.list.d/aliyun.list
 
-#Ubuntu 24.04
+#debian 13
 
 # RUN sed -i 's@deb.debian.org@mirrors.aliyun.com@g' /etc/apt/sources.list.d/debian.sources && \
 #     apt-get update && \
@@ -33,24 +34,35 @@ ENV PATH="/opt/venv/bin:$PATH"
 
 COPY . /opt/CTFd
 
-RUN pip install --no-cache-dir -r requirements.txt \
-    -i https://repo.huaweicloud.com/repository/pypi/simple/ \
-    --trusted-host repo.huaweicloud.com
+RUN pip install -r requirements.txt
+# RUN pip install --no-cache-dir -r requirements.txt \
+#     -i https://repo.huaweicloud.com/repository/pypi/simple/ \
+#     --trusted-host repo.huaweicloud.com
 
-RUN for d in CTFd/plugins/*; do \
-        if [ -f "$d/requirements.txt" ]; then \
-            pip install --no-cache-dir -r "$d/requirements.txt" \
-            -i https://repo.huaweicloud.com/repository/pypi/simple/ \
-            --trusted-host repo.huaweicloud.com; \
-        fi; \
-    done
+ RUN for d in CTFd/plugins/*; do \
+         if [ -f "$d/requirements.txt" ]; then \
+             pip install -r "$d/requirements.txt"; \
+             fi; \
+     done
+
+# RUN for d in CTFd/plugins/*; do \
+#         if [ -f "$d/requirements.txt" ]; then \
+#             pip install --no-cache-dir -r "$d/requirements.txt" \
+#             -i https://repo.huaweicloud.com/repository/pypi/simple/ \
+#             --trusted-host repo.huaweicloud.com; \
+#         fi; \
+#     done
 
 
 FROM python:3.11-slim-bookworm AS release
 WORKDIR /opt/CTFd
 
 # hadolint ignore=DL3008
-RUN sed -i 's@deb.debian.org@mirrors.aliyun.com@g' /etc/apt/sources.list.d/debian.sources
+
+#debian 12
+# RUN sed -i 's@deb.debian.org@mirrors.aliyun.com@g' /etc/apt/sources.list.d/debian.sources
+
+#debian 13
 # RUN sed -i 's@deb.debian.org@mirrors.aliyun.com@g' /etc/apt/sources.list.d/debian.sources && \
 #     apt-get update && \
 #     apt-get install -y --no-install-recommends \

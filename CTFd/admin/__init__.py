@@ -18,6 +18,7 @@ from flask import (
 admin = Blueprint("admin", __name__)
 
 # isort:imports-firstparty
+from CTFd.time import utcnow
 from CTFd.admin import challenges  # noqa: F401,I001
 from CTFd.admin import notifications  # noqa: F401,I001
 from CTFd.admin import pages  # noqa: F401,I001
@@ -121,7 +122,7 @@ def import_ctf():
 def export_ctf():
     backup = export_ctf_util()
     ctf_name = ctf_config.ctf_name()
-    day = datetime.datetime.now().strftime("%Y-%m-%d_%T")
+    day = utcnow().strftime("%Y-%m-%d_%T")
     full_name = "{}.{}.zip".format(ctf_name, day)
     return send_file(
         backup, cache_timeout=-1, as_attachment=True, attachment_filename=full_name

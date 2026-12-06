@@ -58,8 +58,8 @@ function submit_form() {
 
       if (method === "PATCH" && response.success) {
         ezToast({
-          title: "Saved",
-          body: "Your changes have been saved",
+          title: "已保存",
+          body: "更改已保存",
         });
       } else {
         window.location =

@@ -5,24 +5,24 @@
 	{% block name %}
 	<div class="form-group">
 		<label>
-			Name:<br>
+			题目名称:<br>
 			<small class="form-text text-muted">
-				The name of your challenge
+				题目的名字
 			</small>
 		</label>
-		<input type="text" class="form-control" name="name" placeholder="Enter challenge name">
+		<input type="text" class="form-control" name="name" placeholder="输入题目名称">
 	</div>
 	{% endblock %}
 
 	{% block category %}
 	<div class="form-group">
 		<label>
-			Category:<br>
+			类别:<br>
 			<small class="form-text text-muted">
-				The category of your challenge
+				题目的类别
 			</small>
 		</label>
-		<input type="text" class="form-control" name="category" placeholder="Enter challenge category">
+		<input type="text" class="form-control" name="category" placeholder="输入题目类别">
 	</div>
 	{% endblock %}
 
@@ -30,9 +30,9 @@
 	{% block message %}
 	<div class="form-group">
 		<label>
-			Message:<br>
+			描述:<br>
 			<small class="form-text text-muted">
-				Use this to give a brief introduction to your challenge.
+				题目的描述
 			</small>
 		</label>
 		<textarea id="new-desc-editor" class="form-control markdown" name="description" rows="10"></textarea>
@@ -45,12 +45,12 @@
 	{% block value %}
 	<div class="form-group">
 		<label>
-			Value:<br>
+			分数:<br>
 			<small class="form-text text-muted">
-				This is how many points are rewarded for solving this challenge.
+				这是解决此题时奖励的积分数量。
 			</small>
 		</label>
-		<input type="number" class="form-control" name="value" placeholder="Enter value" required>
+		<input type="number" class="form-control" name="value" placeholder="分数" required>
 	</div>
 	{% endblock %}
 

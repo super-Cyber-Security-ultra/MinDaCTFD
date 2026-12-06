@@ -1,12 +1,13 @@
-from datetime import datetime
+import datetime
 
 from flask import request
 from flask_restx import Namespace, Resource, abort
-
+import os
+from CTFd.time import utcnow
 from CTFd.utils import get_config
 from CTFd.utils import user as current_user
 from CTFd.utils.decorators import admins_only, authed_only
-
+from zoneinfo import ZoneInfo
 from .decorators import challenge_visible, frequency_limited
 from .utils.control import ControlUtil
 from .utils.db import DBContainer
@@ -83,10 +84,10 @@ class UserContainers(Resource):
             'success': True,
             'data': {
                 'lan_domain': (
-                    "http://"+f"{get_config('whale:frp_direct_ip_address', '127.0.0.1')}:{container.port}"
+                    f"https://{get_config('whale:frp_direct_ip_address', '127.0.0.1')}:{container.port}"
                 ),
                 'user_access': Router.access(container),
-                'remaining_time': timeout - (datetime.now() - container.start_time).seconds,
+                'remaining_time': timeout - (utcnow() - container.start_time).seconds,
             }
         }
 

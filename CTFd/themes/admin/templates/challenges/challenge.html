@@ -9,7 +9,7 @@
 		<div class="modal-dialog modal-xl">
 			<div class="modal-content">
 				<div class="modal-header">
-					<h3 class="text-center w-100 p-0 m-0">Challenge Preview</h3>
+					<h3 class="text-center w-100 p-0 m-0">查看题目</h3>
 					<button type="button" class="close" data-dismiss="modal" aria-label="Close">
 						<span aria-hidden="true">&times;</span>
 					</button>
@@ -18,7 +18,7 @@
 				</div>
 				<div class="text-center">
 					<h5>
-						Preview may be slightly different from the user-facing interface
+						预览界面可能与用户实际操作界面略有差异
 					</h5>
 				</div>
 			</div>
@@ -29,7 +29,7 @@
 		<div class="modal-dialog modal-lg">
 			<div class="modal-content">
 				<div class="modal-header">
-					<h2 class="modal-action text-center w-100">Comments</h2>
+					<h2 class="modal-action text-center w-100">评论</h2>
 					<button type="button" class="close" data-dismiss="modal" aria-label="Close">
 						<span aria-hidden="true">&times;</span>
 					</button>
@@ -57,23 +57,23 @@
 					{{ challenge.state }}
 				</span>
 			</h5>
-			<h3 class="text-center">{{ challenge.value }} points</h3>
+			<h3 class="text-center">{{ challenge.value }} 分</h3>
 			<div class="pt-3">
 				<a class="preview-challenge">
 					<i class="btn-fa fas fa-file-alt fa-2x px-2" data-toggle="tooltip" data-placement="top"
-					   title="Preview Challenge"></i>
+					   title="预览题目"></i>
 				</a>
 				<a class="no-decoration" href="{{ url_for('admin.submissions_listing', submission_type='correct', field='challenge_id', q=challenge.id) }}">
 					<i class="btn-fa fas fa-tasks fa-2x px-2" data-toggle="tooltip" data-placement="top"
-					   title="Correct Submissions"></i>
+					   title="正确提交"></i>
 				</a>
 				<a class="comments-challenge">
 					<i class="btn-fa fas fa-comments fa-2x px-2" data-toggle="tooltip" data-placement="top"
-					   title="Comments"></i>
+					   title="评论"></i>
 				</a>
 				<a class="delete-challenge">
 					<i class="btn-fa fas fa-trash-alt fa-2x px-2" data-toggle="tooltip" data-placement="top"
-					   title="Delete Challenge"></i>
+					   title="删除题目"></i>
 				</a>
 			</div>
 		</div>
@@ -83,20 +83,20 @@
 		<div class="row">
 			<div class="col-md-6">
 				<nav class="nav nav-tabs nav-fill" id="challenge-properties" role="tablist">
-					<a class="nav-item nav-link small active" data-toggle="tab" href="#files" role="tab">Files</a>
+					<a class="nav-item nav-link small active" data-toggle="tab" href="#files" role="tab">附件</a>
 					<a class="nav-item nav-link small" data-toggle="tab" href="#flags" role="tab">Flags</a>
-					<a class="nav-item nav-link small" data-toggle="tab" href="#topics" role="tab">Topics</a>
-					<a class="nav-item nav-link small" data-toggle="tab" href="#tags" role="tab">Tags</a>
-					<a class="nav-item nav-link small" data-toggle="tab" href="#hints" role="tab">Hints</a>
-					<a class="nav-item nav-link small" data-toggle="tab" href="#requirements" role="tab">Requirements</a>
-					<a class="nav-item nav-link small" data-toggle="tab" href="#next" role="tab">Next</a>
+					<a class="nav-item nav-link small" data-toggle="tab" href="#topics" role="tab">主题</a>
+					<a class="nav-item nav-link small" data-toggle="tab" href="#tags" role="tab">标签</a>
+					<a class="nav-item nav-link small" data-toggle="tab" href="#hints" role="tab">提示</a>
+					<a class="nav-item nav-link small" data-toggle="tab" href="#requirements" role="tab">前置</a>
+					<a class="nav-item nav-link small" data-toggle="tab" href="#next" role="tab">下一题</a>
 				</nav>
 
 				<div class="tab-content" id="nav-tabContent">
 					<div class="tab-pane fade show active" id="files" role="tabpanel">
 						<div class="row">
 							<div class="col-md-12">
-								<h3 class="text-center py-3 d-block">Files</h3>
+								<h3 class="text-center py-3 d-block">附件</h3>
 								{% include "admin/modals/challenges/files.html" %}
 							</div>
 						</div>
@@ -112,7 +112,7 @@
 					<div class="tab-pane fade" id="topics" role="tabpanel">
 						<div class="row">
 							<div class="col-md-12">
-								<h3 class="text-center py-3 d-block">Topics</h3>
+								<h3 class="text-center py-3 d-block">主题</h3>
 								{% include "admin/modals/challenges/topics.html" %}
 							</div>
 						</div>
@@ -120,7 +120,7 @@
 					<div class="tab-pane fade" id="tags" role="tabpanel">
 						<div class="row">
 							<div class="col-md-12">
-								<h3 class="text-center py-3 d-block">Tags</h3>
+								<h3 class="text-center py-3 d-block">标签</h3>
 								{% include "admin/modals/challenges/tags.html" %}
 							</div>
 						</div>
@@ -128,7 +128,7 @@
 					<div class="tab-pane fade" id="hints" role="tabpanel">
 						<div class="row">
 							<div class="col-md-12">
-								<h3 class="text-center py-3 d-block">Hints</h3>
+								<h3 class="text-center py-3 d-block">提示</h3>
 								{% include "admin/modals/challenges/hints.html" %}
 							</div>
 						</div>
@@ -136,7 +136,7 @@
 					<div class="tab-pane fade" id="requirements" role="tabpanel">
 						<div class="row">
 							<div class="col-md-12">
-								<h3 class="text-center py-3 d-block">Requirements</h3>
+								<h3 class="text-center py-3 d-block">前置</h3>
 								{% include "admin/modals/challenges/requirements.html" %}
 							</div>
 						</div>
@@ -144,7 +144,7 @@
 					<div class="tab-pane fade" id="next" role="tabpanel">
 						<div class="row">
 							<div class="col-md-12">
-								<h3 class="text-center py-3 d-block">Next Challenge</h3>
+								<h3 class="text-center py-3 d-block">下道题</h3>
 								{% include "admin/modals/challenges/next.html" %}
 							</div>
 						</div>

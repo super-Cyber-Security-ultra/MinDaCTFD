@@ -1,6 +1,8 @@
 services:
   ctfd:
-    build: .
+    build:
+      context: .
+      dockerfile: Dockerfile-mirror
     user: root
     restart: always
     ports:
@@ -14,6 +16,7 @@ services:
       - ACCESS_LOG=-
       - ERROR_LOG=-
       - REVERSE_PROXY=true
+      - TZ=Asia/Shanghai
     volumes:
       - .data/CTFd/logs:/var/log/CTFd
       - .data/CTFd/uploads:/var/uploads
@@ -63,7 +66,26 @@ services:
     - .data/redis:/data
     networks:
         internal:
-  
+
+  frps:
+    image: glzjin/frp:latest
+    restart: always
+    volumes:
+      - ./frp:/conf/
+    entrypoint:
+      - /usr/local/bin/frps
+      - -c
+      - /conf/frps.ini
+    ports:
+      - "28000-28200:28000-28200"
+      - "8080:80"
+      - "6490:6490"
+    networks:
+      default:
+      frp:
+        ipv4_address: 172.1.0.4
+      frp_containers:
+
   frpc:
     image: glzjin/frp:latest
     restart: always
@@ -73,6 +95,8 @@ services:
         - /usr/local/bin/frpc
         - -c
         - /conf/frpc.ini
+    depends_on:
+      - frps
     networks:
         frp:
             ipv4_address: 172.1.0.3
@@ -93,11 +117,11 @@ networks:
         attachable: true
         ipam:
             config:
-                - subnet: 172.1.0.0/16
+                - subnet: 172.1.0.0/24
     frp_containers:
         driver: overlay
         attachable: true
         internal: true
         ipam:
             config:
-                - subnet: 172.2.0.0/16
+                - subnet: 172.2.0.0/24

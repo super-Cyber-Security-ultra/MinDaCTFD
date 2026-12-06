@@ -2,8 +2,8 @@
 	<form id="user-mode-form" method="POST" autocomplete="off" class="w-100 custom-config-form">
 		<div class="form-group">
 			<label for="ctf_name">
-				User Mode
-				<small class="form-text text-muted">Controls whether users play as themselves (User Mode) or join together as teams (Team Mode).</small>
+				比赛模式
+				<small class="form-text text-muted">决定用户是否独自战斗(个人模式)，或者像狼群一样战斗(团队模式).</small>
 			</label>
 
 			<div class="row pt-3">
@@ -16,14 +16,14 @@
 									<div class="form-check">
 										<input class="form-check-input card-radio-clone" type="radio" style="visibility: hidden;" checked>
 										<span class="form-check-label text-center">
-											<h5>Team Mode</h5>
+											<h5>团队模式</h5>
 										</span>
 										<ul class="p-0 small">
-											<li>Participants register accounts and form teams</li>
-											<li>If a team member solves a challenge, the entire team receives credit</li>
+											<li>参与者注册账户并组成团队</li>
+											<li>如果团队成员解决了挑战，整个团队都会获得积分</li>
 											<br>
-											<li>Easier to see which team member solved a challenge</li>
-											<li>May be slightly more difficult to administer</li>
+											<li>更容易看出是哪个团队成员解决了挑战</li>
+											<li>可能稍微更难管理</li>
 										</ul>
 									</div>
 								</span>
@@ -40,14 +40,14 @@
 									<div class="form-check">
 										<input class="form-check-input card-radio-clone" type="radio" style="visibility: hidden;" checked>
 										<span class="form-check-label text-center">
-											<h5>User Mode</h5>
+											<h5>个人模式</h5>
 										</span>
 										<ul class="p-0 small">
-											<li>Participants only register an individual account</li>
-											<li>Players can share accounts to form pseudo-teams</li>
+											<li>参与者只注册一个个人账户</li>
+											<li>玩家可能共享账户来形成伪团队</li>
 											<br>
-											<li>Easier to organize</li>
-											<li>Difficult to attribute solutions to individual team members</li>
+											<li>更容易组织</li>
+											<li>难以将事故原因归因于个体团队成员</li>
 										</ul>
 									</div>
 								</span>
@@ -60,13 +60,13 @@
 
 		<div class="alert alert-danger text-center" role="alert">
 			<p>
-				<strong>Changing your user mode will also delete all submissions or records that a user took an action.</strong>
-				<br><small>(Submissions, Awards, Unlocks, Tracking)</small>
+				<strong>改变比赛模式会同时删除掉所有flag提交记录</strong>
+				<br><small>(提交记录, 奖项, 解出, 大数据)</small>
 			</p>
 		</div>
 
 		<button type="submit" class="btn btn-md btn-primary float-right">
-			Update
+			更新
 		</button>
 	</form>
 </div>

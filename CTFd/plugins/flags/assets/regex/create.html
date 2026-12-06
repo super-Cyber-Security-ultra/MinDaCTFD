@@ -7,8 +7,8 @@
 </div>
 <div class="form-group">
 	<select class="form-control custom-select col-md-6" name="data">
-		<option value="">Case Sensitive</option>
-		<option value="case_insensitive">Case Insensitive</option>
+		<option value="">区分大小写</option>
+		<option value="case_insensitive">不区分大小写</option>
 	</select>
 </div>
 <div class="form-group">
@@ -16,20 +16,20 @@
 	<table class="table small">
 		<thead>
 			<tr>
-				<th scope="col">Description</th>
+				<th scope="col">描述</th>
 				<th scope="col">Flag</th>
 			</tr>
 		</thead>
 		<tr>
-			<td>Match any content inside of flag{}:</td>
+			<td>匹配flag{}内的任何内容:</td>
 			<td><code>flag{.*}</code></td>
 		</tr>
 		<tr>
-			<td>Match numeric flags:</td>
+			<td>匹配数字flags:</td>
 			<td><code>flag{(\d+)}</code></td>
 		</tr>
 		<tr>
-			<td>Accept flags with or without the flag format prefix:</td>
+			<td>是否允许带有flag前缀或者不带有的flag:</td>
 			<td><code>(flag{)?this_is_a_flag(})?</code></td>
 		</tr>
 	</table>

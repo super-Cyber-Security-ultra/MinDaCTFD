@@ -14,7 +14,7 @@ from .utils.control import ControlUtil
 
 class DynamicValueDockerChallenge(BaseChallenge):
     id = "dynamic_docker"  # Unique identifier used to register challenges
-    name = "dynamic_docker"  # Name of a challenge type
+    name = "动态docker靶机"  # Name of a challenge type
     # Blueprint used to access the static_folder directory.
     blueprint = Blueprint(
         "ctfd-whale-challenge",
@@ -76,8 +76,8 @@ class DynamicValueDockerChallenge(BaseChallenge):
         if len(flags) > 0:
             for flag in flags:
                 if get_flag_class(flag.type).compare(flag, submission):
-                    return True, "Correct"
-            return False, "Incorrect"
+                    return True, "正确"
+            return False, "错误"
         else:
             user_id = current_user.get_current_user().id
             q = db.session.query(WhaleContainer)
@@ -85,12 +85,12 @@ class DynamicValueDockerChallenge(BaseChallenge):
             q = q.filter(WhaleContainer.challenge_id == challenge.id)
             records = q.all()
             if len(records) == 0:
-                return False, "Please solve it during the container is running"
+                return False, "请在容器正在运行的时候解决题目"
 
             container = records[0]
             if container.flag == submission:
-                return True, "Correct"
-            return False, "Incorrect"
+                return True, "正确"
+            return False, "错误"
 
     @classmethod
     def solve(cls, user, team, challenge, request):

@@ -9,10 +9,10 @@ class ChallengeSearchForm(BaseForm):
     field = SelectField(
         "Search Field",
         choices=[
-            ("name", "Name"),
-            ("id", "ID"),
-            ("category", "Category"),
-            ("type", "Type"),
+            ("name", "用户名"),
+            ("id", "用户ID"),
+            ("category", "题目类别"),
+            ("type", "题目类型"),
         ],
         default="name",
         validators=[InputRequired()],
@@ -23,8 +23,8 @@ class ChallengeSearchForm(BaseForm):
 
 class ChallengeFilesUploadForm(BaseForm):
     file = MultipleFileField(
-        "Upload Files",
-        description="Attach multiple files using Control+Click or Cmd+Click.",
+        "上传文件",
+        description="使用 Control+Click 或 Cmd+Click 附加多个文件。",
         validators=[InputRequired()],
     )
-    submit = SubmitField("Upload")
+    submit = SubmitField("上传")
